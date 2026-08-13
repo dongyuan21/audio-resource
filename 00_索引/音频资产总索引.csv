@@ -1,0 +1,44 @@
+asset_id,package,group,asset_file,relative_path,source_path,duration_s,tags,description,review_status
+M25441-01,MJ25441,音阶得分组,MJ25441_e_score_streak_01.mp3,MJ25441/01_音阶得分组/MJ25441_e_score_streak_01.mp3,MJ25441_AE/(素材)/音/e_score_streak_1.mp3,1.776,MJ25441;连续得分;音阶;streak_01,连续得分递进组第1段,命名与组关系明确;音阶细节待试听
+M25441-02,MJ25441,音阶得分组,MJ25441_e_score_streak_02.mp3,MJ25441/01_音阶得分组/MJ25441_e_score_streak_02.mp3,MJ25441_AE/(素材)/音/e_score_streak_2.mp3,1.776,MJ25441;连续得分;音阶;streak_02,连续得分递进组第2段,命名与组关系明确;音阶细节待试听
+M25441-03,MJ25441,音阶得分组,MJ25441_e_score_streak_03.mp3,MJ25441/01_音阶得分组/MJ25441_e_score_streak_03.mp3,MJ25441_AE/(素材)/音/e_score_streak_3.mp3,1.750,MJ25441;连续得分;音阶;streak_03,连续得分递进组第3段,命名与组关系明确;音阶细节待试听
+M25441-04,MJ25441,音阶得分组,MJ25441_e_score_streak_04.mp3,MJ25441/01_音阶得分组/MJ25441_e_score_streak_04.mp3,MJ25441_AE/(素材)/音/e_score_streak_4.mp3,1.776,MJ25441;连续得分;音阶;streak_04,连续得分递进组第4段,命名与组关系明确;音阶细节待试听
+M25441-05,MJ25441,音阶得分组,MJ25441_e_score_streak_05.mp3,MJ25441/01_音阶得分组/MJ25441_e_score_streak_05.mp3,MJ25441_AE/(素材)/音/e_score_streak_5.mp3,2.403,MJ25441;连续得分;音阶;streak_05,连续得分递进组第5段,命名与组关系明确;音阶细节待试听
+M25441-06,MJ25441,音阶得分组,MJ25441_e_score_streak_06.mp3,MJ25441/01_音阶得分组/MJ25441_e_score_streak_06.mp3,MJ25441_AE/(素材)/音/e_score_streak_6.mp3,2.351,MJ25441;连续得分;音阶;streak_06,连续得分递进组第6段,命名与组关系明确;音阶细节待试听
+M25441-07,MJ25441,音阶得分组,MJ25441_e_score_streak_07.mp3,MJ25441/01_音阶得分组/MJ25441_e_score_streak_07.mp3,MJ25441_AE/(素材)/音/e_score_streak_7.mp3,2.403,MJ25441;连续得分;音阶;streak_07,连续得分递进组第7段,命名与组关系明确;音阶细节待试听
+M25441-08,MJ25441,音阶得分组,MJ25441_e_score_streak_08.mp3,MJ25441/01_音阶得分组/MJ25441_e_score_streak_08.mp3,MJ25441_AE/(素材)/音/e_score_streak_8.mp3,2.456,MJ25441;连续得分;音阶;streak_08,连续得分递进组第8段,命名与组关系明确;音阶细节待试听
+M25441-09,MJ25441,音阶得分组,MJ25441_e_score_streak_09.mp3,MJ25441/01_音阶得分组/MJ25441_e_score_streak_09.mp3,MJ25441_AE/(素材)/音/e_score_streak_9.mp3,2.377,MJ25441;连续得分;音阶;streak_09,连续得分递进组第9段,命名与组关系明确;音阶细节待试听
+M25441-10,MJ25441,音阶得分组,MJ25441_e_score_streak_10.mp3,MJ25441/01_音阶得分组/MJ25441_e_score_streak_10.mp3,MJ25441_AE/(素材)/音/e_score_streak_10.mp3,1.907,MJ25441;连续得分;音阶;streak_10,连续得分递进组第10段,命名与组关系明确;音阶细节待试听
+M25441-11,MJ25441,短促交互,MJ25441_mahjong_birth.mp3,MJ25441/02_短促交互/MJ25441_mahjong_birth.mp3,MJ25441_AE/(素材)/源/mahjong_birth.mp3,0.576,MJ25441;麻将;出生;开局,麻将出生或开局出现音,命名明确;音色待试听
+M25441-12,MJ25441,短促交互,MJ25441_mahjong_check1.mp3,MJ25441/02_短促交互/MJ25441_mahjong_check1.mp3,MJ25441_AE/(素材)/源/mahjong_check1.mp3,0.236,MJ25441;麻将;检查;选中,检查或选中确认的短促交互音,命名明确;音色待试听
+M25441-13,MJ25441,短促交互,MJ25441_mahjong_match.mp3,MJ25441/02_短促交互/MJ25441_mahjong_match.mp3,MJ25441_AE/(素材)/源/mahjong_match.mp3,0.236,MJ25441;麻将;匹配;命中,匹配或命中的短促交互音,命名明确;音色待试听
+M25441-14,MJ25441,短促交互,MJ25441_mahjong_uncheck.mp3,MJ25441/02_短促交互/MJ25441_mahjong_uncheck.mp3,MJ25441_AE/(素材)/源/mahjong_uncheck.mp3,0.236,MJ25441;麻将;取消;未选中,取消或未选中的短促交互音,命名明确;音色待试听
+M25441-15,MJ25441,短促交互,MJ25441_mahjong_wrong.mp3,MJ25441/02_短促交互/MJ25441_mahjong_wrong.mp3,MJ25441_AE/(素材)/源/mahjong_wrong.mp3,0.210,MJ25441;麻将;错误;失败操作,错误操作或失败的短促提示音,命名明确;音色待试听
+M25441-16,MJ25441,连击组合,MJ25441_mahjong_allcombo.mp3,MJ25441/03_连击组合/MJ25441_mahjong_allcombo.mp3,MJ25441_AE/(素材)/源/mahjong_allcombo.mp3,1.804,MJ25441;麻将;全连击;组合奖励,完整连击或组合完成事件音,命名明确;音色待试听
+M25441-17,MJ25441,结果提示,MJ25441_Amazing.mp3,MJ25441/04_结果提示/MJ25441_Amazing.mp3,MJ25441_AE/(素材)/音/Amazing.mp3,1.272,MJ25441;英文评价;Amazing;奖励,英文评价词Amazing,命名明确;是否为语音待试听
+M25441-18,MJ25441,结果提示,MJ25441_Excellect.mp3,MJ25441/04_结果提示/MJ25441_Excellect.mp3,MJ25441_AE/(素材)/音/Excellect.mp3,1.296,MJ25441;英文评价;Excellent;奖励,原文件拼写Excellect;按Excellent语义检索,命名明确;是否为语音待试听
+M25441-19,MJ25441,结果提示,MJ25441_Good.mp3,MJ25441/04_结果提示/MJ25441_Good.mp3,MJ25441_AE/(素材)/音/Good.mp3,0.864,MJ25441;英文评价;Good;奖励,英文评价词Good,命名明确;是否为语音待试听
+M25441-20,MJ25441,结果提示,MJ25441_Great.mp3,MJ25441/04_结果提示/MJ25441_Great.mp3,MJ25441_AE/(素材)/音/Great.mp3,0.864,MJ25441;英文评价;Great;奖励,英文评价词Great,命名明确;是否为语音待试听
+M25441-21,MJ25441,结果提示,MJ25441_Unbelievable.mp3,MJ25441/04_结果提示/MJ25441_Unbelievable.mp3,MJ25441_AE/(素材)/音/Unbelievable.mp3,1.536,MJ25441;英文评价;Unbelievable;奖励,英文评价词Unbelievable,命名明确;是否为语音待试听
+M25441-22,MJ25441,结果提示,MJ25441_禁止声.mp3,MJ25441/04_结果提示/MJ25441_禁止声.mp3,MJ25441_AE/(素材)/源/禁止声_爱给网_aigei_com.mp3,3.000,MJ25441;禁止;不可操作;拒绝,禁止或不可操作提示,命名明确;音色待试听
+M25441-23,MJ25441,BGM长音,MJ25441_mahjong_bgm.mp3,MJ25441/05_BGM长音/MJ25441_mahjong_bgm.mp3,MJ25441_AE/(素材)/源/mahjong_bgm.mp3,32.027,MJ25441;麻将;BGM;背景音乐,麻将背景音乐;不作为短促音效,命名明确;音乐内容待试听
+M26340-01,MJ26340,音阶得分组,MJ26340_e_score_streak_02.mp3,MJ26340/01_音阶得分组/MJ26340_e_score_streak_02.mp3,MJ26340-AE/(素材)/e_score_streak_2.mp3,1.463,MJ26340;连续得分;音阶;streak_02,连续得分递进组第2段,命名与组关系明确;音阶细节待试听
+M26340-02,MJ26340,音阶得分组,MJ26340_e_score_streak_03.mp3,MJ26340/01_音阶得分组/MJ26340_e_score_streak_03.mp3,MJ26340-AE/(素材)/e_score_streak_3.mp3,1.698,MJ26340;连续得分;音阶;streak_03,连续得分递进组第3段,命名与组关系明确;音阶细节待试听
+M26340-03,MJ26340,音阶得分组,MJ26340_e_score_streak_04.mp3,MJ26340/01_音阶得分组/MJ26340_e_score_streak_04.mp3,MJ26340-AE/(素材)/e_score_streak_4.mp3,1.724,MJ26340;连续得分;音阶;streak_04,连续得分递进组第4段,命名与组关系明确;音阶细节待试听
+M26340-04,MJ26340,音阶得分组,MJ26340_e_score_streak_05.mp3,MJ26340/01_音阶得分组/MJ26340_e_score_streak_05.mp3,MJ26340-AE/(素材)/e_score_streak_5.mp3,2.403,MJ26340;连续得分;音阶;streak_05,连续得分递进组第5段,命名与组关系明确;音阶细节待试听
+M26340-05,MJ26340,音阶得分组,MJ26340_e_score_streak_06.mp3,MJ26340/01_音阶得分组/MJ26340_e_score_streak_06.mp3,MJ26340-AE/(素材)/e_score_streak_6.mp3,1.724,MJ26340;连续得分;音阶;streak_06,连续得分递进组第6段,命名与组关系明确;音阶细节待试听
+M26340-06,MJ26340,短促交互,MJ26340_mahjong_birth.mp3,MJ26340/02_短促交互/MJ26340_mahjong_birth.mp3,MJ26340-AE/(素材)/mahjong_birth.MP3,0.627,MJ26340;麻将;出生;开局,麻将出生或开局出现音,命名明确;音色待试听
+M26340-07,MJ26340,短促交互,MJ26340_mahjong_wrong.mp3,MJ26340/02_短促交互/MJ26340_mahjong_wrong.mp3,MJ26340-AE/(素材)/mahjong_wrong.mp3,0.445,MJ26340;麻将;错误;失败操作,错误操作或失败的短促提示音,命名明确;音色待试听
+M26340-08,MJ26340,破碎碰撞,MJ26340_砖块碎裂1.mp3,MJ26340/03_破碎碰撞/MJ26340_砖块碎裂1.mp3,MJ26340-AE/(素材)/砖块碎裂1_爱给网_aigei_com.mp3,1.760,MJ26340;砖块;碎裂;破碎;碰撞,砖块碎裂过程音;不是单次点击,命名明确;音色待试听
+M26340-09,MJ26340,结果提示,MJ26340_错误音效.mp3,MJ26340/04_结果提示/MJ26340_错误音效.mp3,MJ26340-AE/(素材)/错误音效_爱给网_aigei_com (1).mp3,0.984,MJ26340;错误;error;提示,错误提示音,命名明确;音色待试听
+M26340-10,MJ26340,结果提示,MJ26340_失败提示.mp3,MJ26340/04_结果提示/MJ26340_失败提示.mp3,MJ26340-AE/(素材)/失败_爱给网_aigei_com.mp3,3.187,MJ26340;失败;fail;结果提示,较长的失败结果提示,命名明确;是否含语音待试听
+M26340-11,MJ26340,结果提示,MJ26340_这边请触发音.mp3,MJ26340/04_结果提示/MJ26340_这边请触发音.mp3,MJ26340-AE/(素材)/“这边请”触发音_20-猜谜-发布结果_爱给网_aigei_com.mp3,4.010,MJ26340;引导;触发;这边请;语音候选,引导或触发提示;可能包含语音,命名明确;是否含语音待试听
+M26340-12,MJ26340,未知命名待试听,MJ26340_9月12日_v1.mp3,MJ26340/05_未知命名待试听/MJ26340_9月12日_v1.mp3,MJ26340-AE/(素材)/9月12日 (1).MP3,0.287,MJ26340;未知;9月12日;短音效,原名无语义的短促音效;待人工命名,待试听确认
+M26340-13,MJ26340,未知命名待试听,MJ26340_9月12日_v2.mp3,MJ26340/05_未知命名待试听/MJ26340_9月12日_v2.mp3,MJ26340-AE/(素材)/9月12日 (1)(1).MP3,0.287,MJ26340;未知;9月12日;短音效,原名无语义的短促音效;与v1内容不同,待试听确认
+AE-01,AE通用,成对前后景,AE_common_hairbrush_bg.wav,AE通用/01_成对前后景/AE_common_hairbrush_bg.wav,Adobe After Effects 2025/Support Files/sounds/hairbrush_bg.wav,0.491,AE;hairbrush;背景;bg, hairbrush背景层;与fg成对使用,命名与fg/bg关系明确;音色待试听
+AE-02,AE通用,成对前后景,AE_common_hairbrush_fg.wav,AE通用/01_成对前后景/AE_common_hairbrush_fg.wav,Adobe After Effects 2025/Support Files/sounds/hairbrush_fg.wav,0.220,AE;hairbrush;前景;fg, hairbrush前景层;与bg成对使用,命名与fg/bg关系明确;音色待试听
+AE-03,AE通用,成对前后景,AE_common_samurai_bg.wav,AE通用/01_成对前后景/AE_common_samurai_bg.wav,Adobe After Effects 2025/Support Files/sounds/samurai_bg.wav,0.399,AE;samurai;背景;bg, samurai背景层;与fg成对使用,命名与fg/bg关系明确;音色待试听
+AE-04,AE通用,成对前后景,AE_common_samurai_fg.wav,AE通用/01_成对前后景/AE_common_samurai_fg.wav,Adobe After Effects 2025/Support Files/sounds/samurai_fg.wav,0.494,AE;samurai;前景;fg, samurai前景层;与bg成对使用,命名与fg/bg关系明确;音色待试听
+AE-05,AE通用,短促点击,AE_common_snap.wav,AE通用/02_短促点击/AE_common_snap.wav,Adobe After Effects 2025/Support Files/sounds/snap.wav,0.324,AE;snap;点击;短促,短促snap或点击候选,命名明确;音色待试听
+AE-06,AE通用,结果提示,AE_common_rnd_okay.wav,AE通用/03_结果提示/AE_common_rnd_okay.wav,Adobe After Effects 2025/Support Files/sounds/rnd_okay.wav,1.100,AE;okay;成功;完成,AE通用成功或完成提示,命名明确;音色待试听
+AE-07,AE通用,结果提示,AE_common_rnd_fail.wav,AE通用/03_结果提示/AE_common_rnd_fail.wav,Adobe After Effects 2025/Support Files/sounds/rnd_fail.wav,0.824,AE;fail;失败;错误,AE通用失败或错误提示,命名明确;音色待试听
